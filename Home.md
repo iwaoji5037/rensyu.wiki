@@ -1,4 +1,4 @@
-Welcome to the rensyu wiki!
+Welcome to the markdown wiki!
 
 # 見出し(Headings) 
 
