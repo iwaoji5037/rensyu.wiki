@@ -1,2 +1,4 @@
 Welcome to the rensyu wiki!
-a
+
+#　見出し
+##　見出し
